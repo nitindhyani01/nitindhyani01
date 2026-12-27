@@ -1,16 +1,33 @@
+# Hi, I’m Nitin Dhyani
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nitindhyani01) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nitin-dhyani) 
+I build web apps for readers and travellers. I work with JavaScript and Java, and I use C and C++ to practise algorithms.
 
+[LinkedIn](https://www.linkedin.com/in/nitin-dhyani/) · [Instagram](https://www.instagram.com/nitindhyani01/)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+## Featured projects
 
+### [LocalLore](https://github.com/nitindhyani01/LocalLore) · A reading list for your next trip
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=nitindhyani01&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+What would you read before a trip to Nainital? Start with a novel set around Naini Lake, then explore Kumaoni poetry. LocalLore brings together 263 book editions in 17 languages across all 28 Indian states and 8 union territories.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=nitindhyani01&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[Explore LocalLore](https://nitindhyani01.github.io/LocalLore/) · [Browse Nainital’s 12 books](https://nitindhyani01.github.io/LocalLore/#recommendations?place=nainital) · [View source](https://github.com/nitindhyani01/LocalLore)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [OmniLog](https://github.com/nitindhyani01/OmniLog_Final) | Organises books, films, TV shows, games, articles and research papers in one collection. | Java, Jakarta Servlets, JSP, MongoDB |
+| [DailyLens](https://github.com/nitindhyani01/News-Web-App) | Displays news posts with a separate admin area and a reader feedback form. | Node.js, Express, EJS, MongoDB |
+| [Notes](https://github.com/nitindhyani01/notes-webapp) | Saves notes in the browser so they’re there on your next visit. | JavaScript, localStorage |
+| [Text to Voice](https://github.com/nitindhyani01/text-to-voice-converter) | Reads text aloud in a voice you choose from your device. | JavaScript, Web Speech API |
+
+## More projects and practice
+
+- **Browser tools** · [Calendar](https://github.com/nitindhyani01/Calander) · [Calculator](https://github.com/nitindhyani01/calculator) · [Password generator](https://github.com/nitindhyani01/Password-Generator)
+- **Interface studies** · [Netflix UI](https://github.com/nitindhyani01/netflix-ui-clone) · [Instagram UI](https://github.com/nitindhyani01/instagram-ui-clone)
+- **Language and framework practice** · [JavaScript](https://github.com/nitindhyani01/Javascript) · [React](https://github.com/nitindhyani01/React-with-projects) · [Java](https://github.com/nitindhyani01/Learning_Java)
+- **Algorithms and problem solving** · [Algorithm design in C](https://github.com/nitindhyani01/C-Program-DAA-) · [LeetCode](https://github.com/nitindhyani01/Leetcode_Solutions) · [NeetCode](https://github.com/nitindhyani01/neetcode-submissions) · [GeeksforGeeks](https://github.com/nitindhyani01/GFG-Questions-SOL)
+
+## Tools I use
+
+**Web** · HTML, CSS, JavaScript, React, Node.js, Express  
+**Languages** · Java, C, C++  
+**Data and infrastructure** · MySQL, MongoDB, Git, GitHub, Docker, AWS, Alibaba Cloud

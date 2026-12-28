@@ -1,33 +1,35 @@
 # Hi, I’m Nitin Dhyani
 
-I build web apps for readers and travellers. I work with JavaScript and Java, and I use C and C++ to practise algorithms.
+I’m an MCA student at Graphic Era Hill University in Dehradun. I’m looking for software development internships, especially in full-stack and backend development.
 
-[LinkedIn](https://www.linkedin.com/in/nitin-dhyani/) · [Instagram](https://www.instagram.com/nitindhyani01/)
+[Connect on LinkedIn](https://www.linkedin.com/in/nitin-dhyani/)
 
 ## Featured projects
 
-### [LocalLore](https://github.com/nitindhyani01/LocalLore) · A reading list for your next trip
+### [LocalLore](https://nitindhyani01.github.io/LocalLore/) · Books by destination
 
-What would you read before a trip to Nainital? Start with a novel set around Naini Lake, then explore Kumaoni poetry. LocalLore brings together 263 book editions in 17 languages across all 28 Indian states and 8 union territories.
+What would you read before a trip to Nainital? Pick a destination, filter books by language or topic, and save a reading list in your browser. I made the filters part of the URL so you can share the exact selection.
 
-[Explore LocalLore](https://nitindhyani01.github.io/LocalLore/) · [Browse Nainital’s 12 books](https://nitindhyani01.github.io/LocalLore/#recommendations?place=nainital) · [View source](https://github.com/nitindhyani01/LocalLore)
+[Browse books about Nainital](https://nitindhyani01.github.io/LocalLore/#recommendations?place=nainital) · [Source code](https://github.com/nitindhyani01/LocalLore)
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [OmniLog](https://github.com/nitindhyani01/OmniLog_Final) | Organises books, films, TV shows, games, articles and research papers in one collection. | Java, Jakarta Servlets, JSP, MongoDB |
-| [DailyLens](https://github.com/nitindhyani01/News-Web-App) | Displays news posts with a separate admin area and a reader feedback form. | Node.js, Express, EJS, MongoDB |
-| [Notes](https://github.com/nitindhyani01/notes-webapp) | Saves notes in the browser so they’re there on your next visit. | JavaScript, localStorage |
-| [Text to Voice](https://github.com/nitindhyani01/text-to-voice-converter) | Reads text aloud in a voice you choose from your device. | JavaScript, Web Speech API |
+### [ResuMatch](https://nitindhyani01.github.io/ResuMatch/) · Résumé and job comparison
 
-## More projects and practice
+Compare a résumé with a job posting and see which lines support each skill match. I extended a Python and Streamlit project with a JavaScript version that runs in the browser. You can adjust skill priorities and see how your score changes after a revision.
 
+[Try the live demo](https://nitindhyani01.github.io/ResuMatch/) · [Source code](https://github.com/nitindhyani01/ResuMatch)
+
+## Backend projects
+
+- **[OmniLog](https://github.com/nitindhyani01/OmniLog_Final)** brings books, films, games and research papers into one collection. Built with Java, Jakarta Servlets, JSP and MongoDB.
+- **[DailyLens](https://github.com/nitindhyani01/News-Web-App)** lets editors publish news and readers send feedback. Built with Node.js, Express, EJS and MongoDB.
+
+<details>
+<summary>More projects and coding practice</summary>
+
+- **Small apps** · [Notes](https://github.com/nitindhyani01/notes-webapp) · [Text to Voice](https://github.com/nitindhyani01/text-to-voice-converter)
 - **Browser tools** · [Calendar](https://github.com/nitindhyani01/Calander) · [Calculator](https://github.com/nitindhyani01/calculator) · [Password generator](https://github.com/nitindhyani01/Password-Generator)
 - **Interface studies** · [Netflix UI](https://github.com/nitindhyani01/netflix-ui-clone) · [Instagram UI](https://github.com/nitindhyani01/instagram-ui-clone)
 - **Language and framework practice** · [JavaScript](https://github.com/nitindhyani01/Javascript) · [React](https://github.com/nitindhyani01/React-with-projects) · [Java](https://github.com/nitindhyani01/Learning_Java)
 - **Algorithms and problem solving** · [Algorithm design in C](https://github.com/nitindhyani01/C-Program-DAA-) · [LeetCode](https://github.com/nitindhyani01/Leetcode_Solutions) · [NeetCode](https://github.com/nitindhyani01/neetcode-submissions) · [GeeksforGeeks](https://github.com/nitindhyani01/GFG-Questions-SOL)
 
-## Tools I use
-
-**Web** · HTML, CSS, JavaScript, React, Node.js, Express  
-**Languages** · Java, C, C++  
-**Data and infrastructure** · MySQL, MongoDB, Git, GitHub, Docker, AWS, Alibaba Cloud
+</details>

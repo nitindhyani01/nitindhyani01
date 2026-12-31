@@ -1,8 +1,8 @@
 # Hi, I’m Nitin Dhyani
 
-I’m an MCA student at Graphic Era Hill University in Dehradun. I’m looking for software development internships, especially in full-stack and backend development.
+I’m an MCA student at Graphic Era Hill University. I build web apps with Python, JavaScript and Java. Right now, I’m learning Go and exploring how backend services communicate over a network.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/nitin-dhyani/)
+**[Portfolio](https://nitindhyani01.github.io/)** · [Résumé](https://nitindhyani01.github.io/Nitin_Dhyani.pdf) · [Portfolio PDF](https://nitindhyani01.github.io/Nitin_Dhyani_Portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/nitin-dhyani/)
 
 ## Featured projects
 
@@ -17,11 +17,6 @@ What would you read before a trip to Nainital? Pick a destination, filter books 
 Compare a résumé with a job posting and see which lines support each skill match. I extended a Python and Streamlit project with a JavaScript version that runs in the browser. You can adjust skill priorities and see how your score changes after a revision.
 
 [Try the live demo](https://nitindhyani01.github.io/ResuMatch/) · [Source code](https://github.com/nitindhyani01/ResuMatch)
-
-## Backend projects
-
-- **[OmniLog](https://github.com/nitindhyani01/OmniLog_Final)** brings books, films, games and research papers into one collection. Built with Java, Jakarta Servlets, JSP and MongoDB.
-- **[DailyLens](https://github.com/nitindhyani01/News-Web-App)** lets editors publish news and readers send feedback. Built with Node.js, Express, EJS and MongoDB.
 
 <details>
 <summary>More projects and coding practice</summary>

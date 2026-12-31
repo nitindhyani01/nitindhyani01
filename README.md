@@ -1,6 +1,6 @@
 # Hi, I’m Nitin Dhyani
 
-I’m an MCA student at Graphic Era Hill University. I build web apps with Python, JavaScript and Java. Right now, I’m learning Go and exploring how backend services communicate over a network.
+I’m an MCA student at Graphic Era Hill University. I build web apps that help people discover books and compare résumés with job descriptions. I’m interested in how software works, from the interface to the data behind it.
 
 **[Portfolio](https://nitindhyani01.github.io/)** · [Résumé](https://nitindhyani01.github.io/Nitin_Dhyani.pdf) · [Portfolio PDF](https://nitindhyani01.github.io/Nitin_Dhyani_Portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/nitin-dhyani/)
 
